@@ -4,3 +4,7 @@ Task1 Output :
 <img width="1920" height="1200" alt="Screenshot 2026-08-13 002638" src="https://github.com/user-attachments/assets/5efd3409-ce69-448c-bc83-b81b67d5b442" />
 <img width="1920" height="1200" alt="Screenshot 2026-08-13 002653" src="https://github.com/user-attachments/assets/103652b0-6252-4a43-aaeb-ab4541613250" />
 
+Task2 Output :
+<img width="1920" height="1200" alt="Screenshot 2026-08-19 221959" src="https://github.com/user-attachments/assets/2e7fd895-bc0d-4f8e-8540-b3c14735651d" />
+<img width="1920" height="1200" alt="Screenshot 2026-08-19 222020" src="https://github.com/user-attachments/assets/cd42467c-5a67-4af0-a8f0-0e804861e30f" />
+
